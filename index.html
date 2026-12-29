@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prahlad Print Solutions — Print Cost Calculator</title>
+  <meta name="description" content="Flex, vinyl और banner printing का area और cost calculator.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">PRAHLAD PRINT SOLUTIONS</p>
+      <h1>प्रिंटिंग कॉस्ट कैलकुलेटर</h1>
+      <p>Flex / Vinyl / Banner का area और अनुमानित खर्च आसानी से निकालें।</p>
+    </header>
+    <section class="panel">
+      <div class="grid">
+        <label>चौड़ाई <input id="width" type="number" min="0" step="0.01" value="10"></label>
+        <label>ऊँचाई <input id="height" type="number" min="0" step="0.01" value="5"></label>
+        <label>माप की यूनिट
+          <select id="unit"><option value="ft">फुट</option><option value="inch">इंच</option><option value="m">मीटर</option></select>
+        </label>
+        <label>रेट (₹ प्रति वर्ग फुट) <input id="rate" type="number" min="0" step="0.01" value="12"></label>
+        <label>अतिरिक्त / वेस्टेज (%) <input id="waste" type="number" min="0" step="0.1" value="0"></label>
+        <label>कॉपी / पीस <input id="qty" type="number" min="1" step="1" value="1"></label>
+      </div>
+      <div class="result">
+        <div><span>एक पीस का एरिया</span><strong id="area">50.00 sq ft</strong></div>
+        <div><span>कुल एरिया</span><strong id="totalArea">50.00 sq ft</strong></div>
+        <div class="grand"><span>अनुमानित कुल कीमत</span><strong id="cost">₹600.00</strong></div>
+      </div>
+      <button id="reset" type="button">डिफ़ॉल्ट रीसेट करें</button>
+      <p class="note">यह अनुमानित कैलकुलेशन है। फाइनल रेट में डिजाइन, लैमिनेशन, फिटिंग, टैक्स और अन्य खर्च अलग हो सकते हैं।</p>
+    </section>
+    <footer>एक छोटा Open Source अभ्यास प्रोजेक्ट • सुधार और सुझाव स्वागत योग्य हैं।</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
